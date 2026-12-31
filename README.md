@@ -22,16 +22,24 @@
   </a>
 
   <h3><code>hyper-ayoub@github ~ $ whoami</code></h3>
-
+  <table>
+<tr>
+<td width="58%" valign="top"><picture>
+   <img width="640" height="360" alt="42b4229a9ec3145edaa895b2415dd720" src="https://github.com/user-attachments/assets/2232c5b7-8a01-4b52-b170-6ccc06d789b2" />
+</picture></td>
+</tr>
+</table> 
+  
+<!-- 
 <table>
 <tr>
-
 <td width="58%" valign="top"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=hyper-ayoub&theme=aurora&style=terminal&label=ayoub+bouagna&mode=light" />
   <img src="https://www.gitskins.com/api/section/wordmark?username=hyper-ayoub&theme=aurora&style=terminal&label=ayoub+bouagna&mode=dark" width="100%" alt="hyper-ayoub wordmark" />
 </picture></td>
 </tr>
-</table>
+</table> -->
+
 </div>
 
 ---
