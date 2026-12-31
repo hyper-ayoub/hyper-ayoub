@@ -259,13 +259,19 @@ const ayoub = {
 </div>
 
 ## 🐧 contributions.sh
+
 <div align="center">
-
 <h3><code>hyper-ayoub@github ~ $ ./contributions.sh</code></h3>
-
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=hyper-ayoub&theme=aurora&style=terminal&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=hyper-ayoub&theme=aurora&style=terminal&mode=dark" width="100%" alt="hyper-ayoub heatmap" />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-insight-terminal-asci.vercel.app/svg?user=hyper-ayoub&theme=mac"
+  />
+  <img
+    src="https://github-readme-insight-terminal-asci.vercel.app/svg?user=hyper-ayoub&theme=mac"
+    width="100%"
+    alt="hyper-ayoub GitHub Contributions"
+  />
 </picture>
 
 </div>
