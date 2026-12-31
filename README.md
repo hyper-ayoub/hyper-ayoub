@@ -201,9 +201,9 @@ const ayoub = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  
-  [![trophy](https://github-profile-trophy-bay.vercel.app/?username=hyper-ayoub&theme=dracula)](https://github.com/ryo-ma/github-profile-trophy)
-  
+
+  [![trophy](https://trophy.ryglcloud.net/?username=hyper-ayoub&theme=dracula)](https://github.com/ryo-ma/github-profile-trophy)
+
 </div>
 
 ---
